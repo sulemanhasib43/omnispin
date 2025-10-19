@@ -6,3 +6,15 @@ name: CdkZ2jhPipelineStack
 
 git:
   repo: "sulemanhasib43/omnispin"
+
+network:
+  vpc_id: your-vpc-id
+
+cluster:
+  name: your-cluster-name
+  jh-asg:
+    instance_class: M5
+    instance_size: LARGE
+    min_capacity: 1
+    max_capacity: 4
+    key_pair: your-key-pair
